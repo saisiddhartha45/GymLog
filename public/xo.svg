@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 256 256"
+     fill="none">
+
+    <g stroke="#a35cff"
+       stroke-width="14"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+
+        <!-- Outer Hexagon -->
+        <polygon
+            points="128,18
+                    210,65
+                    210,191
+                    128,238
+                    46,191
+                    46,65"/>
+
+        <!-- X -->
+        <path d="M92 96 L118 160"/>
+        <path d="M118 96 L92 160"/>
+
+        <!-- P -->
+        <path d="
+            M144 96
+            V160
+
+            M144 96
+            H166
+
+            Q176 96 176 106
+
+            V122
+
+            Q176 132 166 132
+
+            H144"/>
+
+    </g>
+
+</svg>

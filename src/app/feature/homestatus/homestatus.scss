@@ -1,0 +1,68 @@
+.home-status{
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+}
+.kg-span{
+  font-weight: 100;
+}
+
+.current-weight{
+  display: flex;
+  background-color: #262626;
+  border-radius: 16px;
+  padding: 5px 0;
+
+}
+
+.weight-graph{
+  width: 50px;
+  height: 50xpx;
+}
+.weight-graph img{
+  width: 50px;
+}
+
+.caret-img img{
+  width: 12px;
+}
+
+.inner-card{
+    display: flex;
+  background-color: #262626;
+  border-radius: 16px;
+  padding: 5px 0;
+  align-items: center;
+  width: 50%;
+}
+
+.xp-img{
+  width: 50px;
+}
+
+.weight-overview{
+  font-size: 12px;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.xp-progress{
+  width: 90%;
+  margin: 5px 0;
+  height: 5px;
+  border-radius: 28px;
+}
+
+.current-xp{
+  gap: 10px;
+}
+.current-level{
+  width: 100%;
+}
+
+.xp-numbers{
+  font-size: 12px;
+}

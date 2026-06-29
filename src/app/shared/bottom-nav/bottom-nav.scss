@@ -1,0 +1,16 @@
+.navbar-btm{
+  position: absolute;
+  bottom: 10px;
+  width: 92%;
+  background-color: #262626;
+  border-radius: 24px;
+  display: flex;
+  gap: 30px;
+  padding: 10px 0;
+  justify-content: center;
+}
+
+.navbar-btm img{
+  width: 50px;
+  cursor: pointer;
+}
