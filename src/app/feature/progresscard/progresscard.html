@@ -1,52 +1,54 @@
-
 <p class="text-secondary title">Today's Progress</p>
 
 <div class="card flex">
-
   <div class="inner-card" routerLink="/calories">
     <div class="calories">
-      <img src="flame.svg" alt="">
-          <p>50%</p>
+      <img src="flame.svg" alt="" />
+      <p>50%</p>
     </div>
     <p>Calories</p>
-    <p class="calorie-numbers">
-
-      2,180 / 2600  <span class="text-secondary">kcal</span>
-    </p>
-
-
+    <p class="calorie-numbers">2,180 / 2600 <span class="text-secondary">kcal</span></p>
   </div>
-  <div class="inner-card">
-
-    <div class="water" routerLink="/water">
-      <img src="water.svg" alt="">
-      <p>40%</p>
-    </div>
+  <div class="inner-card" routerLink="/water">
+    <mat-card class="water-card">
+      <mat-card-content>
+        <div class="spinner-container">
+          <div class="spinner-border"></div>
+          <div class="spinner-body">
+            <img src="water.svg" alt="" />
+            <p>{{ value }} %</p>
+          </div>
+          <mat-progress-spinner
+            class="waterspinner"
+            [mode]="mode"
+            [value]="value"
+            [diameter]="130"
+            [strokeWidth]="7"
+          >
+          </mat-progress-spinner>
+        </div>
+      </mat-card-content>
+    </mat-card>
     <p>Water</p>
 
     <p class="water-numbers">
-      2.3 / 4 <span class="text-secondary">L</span>
+      {{ waterIntake }} / {{ waterGoal }} <span class="text-secondary">L</span>
     </p>
   </div>
   <div class="inner-card" routerLink="/sleep">
-
     <div class="sleep">
-      <img src="moon.svg" alt="">
+      <img src="moon.svg" alt="" />
       <p>86%</p>
     </div>
     <p>Sleep</p>
 
-    <p class="sleep-numbers">
-      7h 35m / <span class="text-secondary">8h</span>
-    </p>
+    <p class="sleep-numbers">7h 35m / <span class="text-secondary">8h</span></p>
   </div>
   <div class="inner-card">
-
     <div class="workout" routerLink="/workout">
-      <img src="dumbbell.svg" alt="">
+      <img src="dumbbell.svg" alt="" />
       <p>100%</p>
     </div>
     <p>Workout</p>
   </div>
-
 </div>

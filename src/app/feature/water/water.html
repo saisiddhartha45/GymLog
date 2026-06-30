@@ -1,1 +1,31 @@
-<p>water works!</p>
+<div class="water-title">
+  <img src="water.svg" alt="" />
+  <p>HYDRATION</p>
+</div>
+<p class="water-quote text-secondary">You're mostly water. Act like it.</p>
+
+<mat-card class="water-card">
+  <mat-card-content>
+    <div class="spinner-container">
+      <div class="spinner-border"></div>
+      <div class="spinner-body">
+        <p class="text-secondary">TODAY</p>
+        <h3>{{ totalWater }} <span class="text-secondary">ml /</span></h3>
+        <p class="text-secondary goalamount">of {{ goalwater }} ml</p>
+      </div>
+      <mat-progress-spinner
+        class="waterspinner"
+        [mode]="mode"
+        [value]="value"
+        [diameter]="300"
+        [strokeWidth]="7"
+      >
+      </mat-progress-spinner>
+    </div>
+  </mat-card-content>
+</mat-card>
+
+<div class="waterlogDiv">
+  <input type="number" placeholder="250" class="water-input" [(ngModel)]="waterAmount" />
+  <button class="water-btn" (click)="getWaterintake()">Log Water</button>
+</div>

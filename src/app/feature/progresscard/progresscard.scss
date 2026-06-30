@@ -1,58 +1,97 @@
-.title{
+@use '@angular/material' as mat;
+
+.title {
   text-transform: uppercase;
   margin-bottom: 10px;
 }
 
-.inner-card{
-    background-color: #262626;
+.inner-card {
+  background-color: #262626;
   border-radius: 16px;
   padding: 10px 15px;
   text-align: center;
   width: 40%;
 }
-.card{
+.card {
   display: flex;
   flex-wrap: wrap;
   gap: 15px;
 }
 
-.calories{
-    width: 35%;
-    height: 55px;
-    margin: 5px auto;
-    border-radius: 50%;
-    padding: 20px;
-    border: 6px solid #ff7a1a;
-    box-shadow: rgb(115 68 22 / 53%) 5px 2.4px 3.2px
+.calories {
+  width: 35%;
+  height: 55px;
+  margin: 5px auto;
+  border-radius: 50%;
+  padding: 20px;
+  border: 6px solid #ff7a1a;
+  box-shadow: rgb(115 68 22 / 53%) 5px 2.4px 3.2px;
 }
 
-.water{
-      width: 35%;
-    height: 55px;
-    margin: 5px auto;
-    border-radius: 50%;
-    padding: 20px;
-    border: 6px solid #4dabff;
-    box-shadow: rgb(22 87 115 / 53%) 5px 2.4px 3.2px
-
+.water {
+  width: 35%;
+  height: 55px;
+  margin: 5px auto;
+  border-radius: 50%;
+  padding: 20px;
+  border: 6px solid #4dabff;
+  box-shadow: rgb(22 87 115 / 53%) 5px 2.4px 3.2px;
 }
 
-.sleep{
-        width: 35%;
-    height: 55px;
-    margin: 5px auto;
-    border-radius: 50%;
-    padding: 20px;
-    border: 6px solid #A35cff;
-    box-shadow: rgb(95 22 115 / 53%) 5px 2.4px 3.2px
+.sleep {
+  width: 35%;
+  height: 55px;
+  margin: 5px auto;
+  border-radius: 50%;
+  padding: 20px;
+  border: 6px solid #a35cff;
+  box-shadow: rgb(95 22 115 / 53%) 5px 2.4px 3.2px;
 }
 
-.workout{
-        width: 35%;
-    height: 55px;
-    margin: 5px auto;
-    border-radius: 50%;
-    padding: 20px;
-    border: 6px solid #8cff4a;
-    box-shadow: rgb(31 115 22 / 53%) 5px 2.4px 3.2px
+.workout {
+  width: 35%;
+  height: 55px;
+  margin: 5px auto;
+  border-radius: 50%;
+  padding: 20px;
+  border: 6px solid #8cff4a;
+  box-shadow: rgb(31 115 22 / 53%) 5px 2.4px 3.2px;
+}
+
+.waterspinner {
+  @include mat.progress-spinner-overrides(
+    (
+      active-indicator-color: #4dabff,
+    )
+  );
+}
+.mat-mdc-card {
+  background-color: transparent;
+}
+
+.spinner-container {
+  position: relative;
+  width: 130px;
+  height: 130px;
+}
+
+.spinner-border {
+  position: absolute;
+  inset: 0;
+  border: 10px solid #4dabff1c; /* Track color */
+  border-radius: 50%;
+}
+
+mat-progress-spinner {
+  position: absolute;
+  inset: 0;
+}
+
+.spinner-body {
+  width: 130px;
+  height: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }

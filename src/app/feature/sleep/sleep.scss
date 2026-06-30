@@ -1,0 +1,46 @@
+.sleep-title{
+      display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-size: 24px;
+}
+
+.sleep-quote{
+  text-align: center;
+}
+
+.sleepbtn-div{
+  text-align: center;
+}
+
+.sleepbtn-div button{
+  padding: 20px 40px;
+  background-color: #6c4bff;
+  color: #fff;
+  border-radius: 32px;
+  font-size: 22px;
+}
+
+.sleep-clock {
+  margin: 30px 0;
+  text-align: center;
+  font-size: 48px;
+  font-weight: bold;
+  font-family: monospace;
+  color: #fff;
+}
+
+.sleepbtn-div {
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+}

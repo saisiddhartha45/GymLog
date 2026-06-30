@@ -1,1 +1,14 @@
-<p>sleep works!</p>
+<p class="sleep-title"><img src="moon.svg" alt="" />Sleep</p>
+<p class="text-secondary sleep-quote">Rest &nbsp; Recover &nbsp; Rise</p>
+
+<div></div>
+
+<div class="sleep-clock">
+  {{ elapsedTime() }}
+</div>
+
+<div class="sleepbtn-div">
+  <button (click)="toggleSleep()">
+    {{ isSleeping ? 'Stop Sleep' : 'Start Sleep' }}
+  </button>
+</div>
